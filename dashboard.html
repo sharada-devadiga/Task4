@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>dashboard</title>
+		<link rel="stylesheet" href="dashboard.css" />
+	</head>
+	<body>
+		<header>
+			<div class="logo">
+				<img src="image\Logo-cnr.png" alt="logo" />
+			</div>
+			<div class="heading">
+				<h1>Dashboard</h1>
+			</div>
+			<div class="nav">
+				<div class="frame">
+					<div class="home">
+						<img src="image\home.png" alt="home" />
+					</div>
+					<div class="search">
+						<img src="image\Search-icon.png" alt="search" />
+					</div>
+					<div class="clinic">
+						<div class="location">
+							<img src="image\location.png" alt="location" />
+							<div class="zywie">Zywie Test Clinic</div>
+							<div class="down">
+								<img src="image\down.png" alt="down" />
+							</div>
+						</div>
+					</div>
+					<div class="notification">
+						<img src="image\Notification.png" alt="notification" />
+					</div>
+				</div>
+				<div class="ca">
+					<img src="image\ca.png" alt="ca" />
+				</div>
+			</div>
+		</header>
+		<div class="middle">
+			<div class="event-row">
+				<div class="event-card">
+					<div class="event-left">
+						<div class="event-icon blue">
+							<img src="image\Icon blue.png" alt="blue icon" />
+						</div>
+						<p class="event-title">Active Enrollments</p>
+						<p class="event-sub">
+							<span class="green">
+								<img
+									src="image\icon_green message.png"
+									alt="message icon"
+								/>
+								5
+							</span>
+							this week
+						</p>
+					</div>
+					<div class="event-value">32</div>
+				</div>
+
+				<div class="event-card">
+					<div class="event-left">
+						<div class="event-icon orange">
+							<img
+								src="image\icon orange.png"
+								alt="orange icon"
+							/>
+						</div>
+						<p class="event-title">Pending Reports</p>
+						<p class="event-sub">
+							<span class="orange">
+								<img
+									src="image\icon_orange message.png"
+									alt="message icon"
+								/>
+								5
+							</span>
+							Requires Review
+						</p>
+					</div>
+
+					<div class="event-value">51</div>
+				</div>
+				<div class="event-card">
+					<div class="event-left">
+						<div class="event-icon pink">
+							<img src="image\icon pink.png" alt="pink icon" />
+						</div>
+						<p class="event-title">Pending Review</p>
+						<p class="event-sub">
+							<span class="pink">
+								<img
+									src="image\icon_pink message.png"
+									alt="message icon"
+								/>
+								12
+							</span>
+							Requires Review
+						</p>
+					</div>
+
+					<div class="event-value">21</div>
+				</div>
+			</div>
+		</div>
+		<div class="content">
+			<div class="left-table">
+				<div class="reports">
+					<div class="table-header">
+						<h3>Reports</h3>
+						<a href="#">View All</a>
+					</div>
+					<table>
+						<thead>
+							<tr>
+								<th>Patient Name</th>
+								<th>Total Events</th>
+								<th>Date</th>
+								<th>Status</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td>
+									Kathryn Murphy <br /><span
+										class="small-text"
+										>MRN-10234</span
+									>
+								</td>
+								<td class="dim">12 Events</td>
+								<td class="dim">12/23/2024</td>
+								<td>
+									<span class="badge pending">Pending</span>
+								</td>
+							</tr>
+							<tr>
+								<td>
+									Leslie Alexander <br /><span
+										class="small-text"
+										>MRN-10891</span
+									>
+								</td>
+								<td class="dim">8 Events</td>
+								<td class="dim">12/23/2024</td>
+								<td>
+									<span class="badge review">In review</span>
+								</td>
+							</tr>
+							<tr>
+								<td>
+									Jane Cooper <br /><span class="small-text"
+										>MRN-10456</span
+									>
+								</td>
+								<td class="dim">06 Events</td>
+								<td class="dim">12/23/2024</td>
+								<td>
+									<span class="badge pending">Pending</span>
+								</td>
+							</tr>
+							<tr>
+								<td>
+									Robert Fox <br /><span class="small-text"
+										>MRN-10782</span
+									>
+								</td>
+								<td class="dim">04 Events</td>
+								<td class="dim">12/23/2024</td>
+								<td>
+									<span class="badge completed"
+										>Completed</span
+									>
+								</td>
+							</tr>
+							<tr>
+								<td>
+									Kent Kalrk <br /><span class="small-text"
+										>MRN-10234</span
+									>
+								</td>
+								<td class="dim">03 Events</td>
+								<td class="dim">12/23/2024</td>
+								<td>
+									<span class="badge review">In Review</span>
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+				<div class="enrollments">
+					<div class="table-header">
+						<h3>Enrollments</h3>
+						<a href="#">View All</a>
+					</div>
+					<table>
+						<thead>
+							<tr>
+								<th>Device Id</th>
+								<th>Patient Name</th>
+								<th>Primary Indication</th>
+								<th>Start Date</th>
+								<th>Status</th>
+							</tr>
+						</thead>
+						<tbody>
+							<tr>
+								<td class="dim">ZV-2048</td>
+
+								<td>Kathryn Murphy</td>
+								<td class="dim">Arrhythmia Monitoring</td>
+								<td class="dim">12/15/2024</td>
+								<td>
+									<span class="badge active">Active</span>
+								</td>
+							</tr>
+							<tr>
+								<td class="dim">ZV-2091</td>
+
+								<td>Leslie Alexander</td>
+								<td class="dim">Post-Event Monitoring</td>
+								<td class="dim">12/10/2024</td>
+								<td>
+									<span class="badge active">Active</span>
+								</td>
+							</tr>
+							<tr>
+								<td class="dim">ZV-2091</td>
+
+								<td>Jane Cooper</td>
+								<td class="dim">Atrial Fibrillation</td>
+								<td class="dim">12/08/2024</td>
+								<td>
+									<span class="badge active blue-badge"
+										>Active</span
+									>
+								</td>
+							</tr>
+							<tr>
+								<td class="dim">ZV-2115</td>
+
+								<td>Robert Fox</td>
+								<td class="dim">Tachycardia Assessment</td>
+								<td class="dim">12/05/2024</td>
+								<td>
+									<span class="badge active">Active</span>
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</div>
+			<div class="right-table">
+				<div class="events">
+					<div class="table-header">
+						<h3>Events</h3>
+						<a href="#">View All</a>
+					</div>
+					<div class="event-item serious">
+						<div class="event-top">
+							<div class="leftside">
+								<div class="avatar-serious">AH</div>
+								<div class="event-info">
+									<h4>
+										Allen Hwakins
+										<span class="dot yellow"></span>
+									</h4>
+									<p>Male,64</p>
+								</div>
+							</div>
+							<span class="tag serious-tag">Serious</span>
+						</div>
+						<div>
+							<p class="event-desc">
+								<img
+									src="image\Vector.png"
+									alt="vector"
+								/>AFib-HR>150 BPM
+							</p>
+						</div>
+						<div class="event-bottom">
+							<p>
+								<img src="image\heart-orange.png" alt="heart" />
+								198 bpm
+							</p>
+							<p>2.36pm <span class="dim">EST 12-16-25</span></p>
+						</div>
+					</div>
+					<div class="event-item critical">
+						<div class="event-top">
+							<div class="leftside">
+								<div class="avatar-critical">AH</div>
+								<div class="event-info">
+									<h4>
+										Allen Hwakins
+										<span class="dot red"></span>
+									</h4>
+									<p>Male,64</p>
+								</div>
+							</div>
+							<span class="tag critical-tag">Critical</span>
+						</div>
+						<div>
+							<p class="event-desc">
+								<img src="image\Vector.png" alt="vector" />VT- >
+								15 beats,HR > 120BPM
+							</p>
+						</div>
+						<div class="event-bottom">
+							<p>
+								<img src="image\heart_red.png" alt="heart" />
+								148 bpm
+							</p>
+							<p>2.25pm <span class="dim">EST 12-15-25</span></p>
+						</div>
+					</div>
+					<div class="event-item critical">
+						<div class="event-top">
+							<div class="leftside">
+								<div class="avatar-critical">AH</div>
+								<div class="event-info">
+									<h4>
+										Allen Hwakins
+										<span class="dot red"></span>
+									</h4>
+									<p>Male,64</p>
+								</div>
+							</div>
+							<span class="tag critical-tag">Critical</span>
+						</div>
+						<div>
+							<p class="event-desc">
+								<img src="image\Vector.png" alt="vector" />AFL-
+								HR > 150 BPM
+							</p>
+						</div>
+						<div class="event-bottom">
+							<p>
+								<img src="image\heart_red.png" alt="heart" />
+								188 bpm
+							</p>
+							<p>2.10pm <span class="dim">EST 12-15-25</span></p>
+						</div>
+					</div>
+					<div class="event-item critical">
+						<div class="event-top">
+							<div class="leftside">
+								<div class="avatar-critical">MR</div>
+								<div class="event-info">
+									<h4>
+										Mason Rivers
+										<span class="dot red"></span>
+									</h4>
+									<p>Male,72</p>
+								</div>
+							</div>
+							<span class="tag critical-tag">Critical</span>
+						</div>
+						<div>
+							<p class="event-desc">
+								<img
+									src="image\Vector.png"
+									alt="vector"
+								/>Severe Bradycardia – HR < 40 BPM
+							</p>
+						</div>
+						<div class="event-bottom">
+							<p>
+								<img src="image\heart_red.png" alt="heart" />
+								38 bpm
+							</p>
+							<p>1.10pm <span class="dim">EST 12-15-25</span></p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</body>
+</html>
